@@ -39,7 +39,13 @@ introduce()
 </p>
 
 ## 🚀 Featured Projects
-nothing for now :)
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/Amirhosin282/black-water">
+  <picture>
+    <source srcset="https://github-readme-stats.vercel.app/api/pin/?username=Amirhosin282&repo=black-water&theme=dark&show_owner=true" media="(prefers-color-scheme: dark)" />
+    <source srcset="https://github-readme-stats.vercel.app/api/pin/?username=Amirhosin282&repo=black-water&theme=default&show_owner=true" media="(prefers-color-scheme: light)" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Amirhosin282&repo=black-water&theme=default&show_owner=true" alt="black-water - Advanced Directory Scanner" />
+  </picture>
+</a>
 
 ## ⚙️ Technically Superior Project (In My Opinion)
 
