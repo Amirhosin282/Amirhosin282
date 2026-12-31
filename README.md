@@ -43,7 +43,7 @@ introduce()
   <picture>
     <source srcset="https://github-readme-stats.vercel.app/api/pin/?username=Amirhosin282&repo=black-water&theme=dark&show_owner=true" media="(prefers-color-scheme: dark)" />
     <source srcset="https://github-readme-stats.vercel.app/api/pin/?username=Amirhosin282&repo=black-water&theme=default&show_owner=true" media="(prefers-color-scheme: light)" />
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Amirhosin282&repo=black-water&theme=default&show_owner=true" alt="a vibe coding game - just for fun ;)" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Amirhosin282&repo=black-water&theme=default&show_owner=true" alt="Black Water - a vibe coding game. just for fun ;)" />
   </picture>
 </a>
 
